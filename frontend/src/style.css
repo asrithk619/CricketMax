@@ -14,3 +14,5 @@ h2{font:500 28px Georgia,serif;margin:0 0 6px}.options{display:grid;gap:8px}.pic
 .detail{border-top:1px solid #bcc8bb;margin-top:26px;padding-top:20px}dl{display:grid;grid-template-columns:repeat(4,1fr)}
 dt,small{font-size:13px}dd{font-size:26px;margin:4px 0}button:hover:enabled{border-color:#284d35}
 @media(max-width:480px){dl{grid-template-columns:repeat(2,1fr)}.pick{gap:10px}}
+
+.over-result{margin-top:16px}.over-result p{margin-top:10px}

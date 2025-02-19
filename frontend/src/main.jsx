@@ -37,6 +37,7 @@ function Decision({state}) {
   const {batter,over,previousBowler,candidates} = state;
   const {data,error} = useApi('/api/strategy/next-bowler', JSON.stringify({batter,over,previousBowler,candidates}));
   const [selected,setSelected] = useState(null);
+  const [revealed, setRevealed] = useState(false);
   const bowler = selected ?? data?.[0]?.bowler;
   return <><section><h2>Who should bowl next?</h2><p>Ranked by historical economy in this phase.</p>
     <div className="options">{error ? <p role="alert">{error}</p> : !data ? <p>Loading bowlers…</p> : data.length === 0 ?
@@ -44,6 +45,15 @@ function Decision({state}) {
       <button className="pick" key={p.bowler} aria-pressed={bowler === p.bowler} onClick={()=>setSelected(p.bowler)}>
         <span>{i+1}</span><div><strong>{p.bowler}</strong><small>{p.reason}</small></div>
         <em>{p.oversRemaining} ov left</em></button>)}</div></section>
+    {data && <section className="over-result">
+      <button aria-expanded={revealed} onClick={()=>setRevealed(!revealed)}>
+        {revealed ? 'Hide over result' : 'Reveal actual bowler and result'}
+      </button>
+      {revealed && <p><strong>{state.outcome.bowler}</strong> bowled over {over}.
+        {' '}{state.outcome.runs} runs, {state.outcome.wickets} {state.outcome.wickets === 1 ? 'wicket' : 'wickets'}.
+        {' '}{data.some(pick => pick.bowler === state.outcome.bowler)
+          ? 'Among the recommended bowlers.' : 'Outside the recommendations.'}</p>}
+    </section>}
     {bowler && <Matchup batter={batter} bowler={bowler}/>}</>;
 }
 

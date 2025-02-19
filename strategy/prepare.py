@@ -44,13 +44,16 @@ def replay(match):
     innings = match["innings"][0]
     for over in innings["overs"]:
         balls = over["deliveries"]
-        states.append(dict(over=over["over"] + 1, runs=runs, wickets=wickets,
+        over_runs = sum(ball["runs"]["total"] for ball in balls)
+        over_wickets = sum(len(ball.get("wickets", [])) for ball in balls)
+        states.append(dict(outcome=dict(bowler=balls[0]["bowler"], runs=over_runs, wickets=over_wickets),
+                           over=over["over"] + 1, runs=runs, wickets=wickets,
                            batter=balls[0]["batter"], previousBowler=previous,
                            candidates=[dict(bowler=b, oversRemaining=4-used[b]) for b in BOWLING_OPTIONS]))
         previous = balls[-1]["bowler"]
         used[previous] += 1
-        runs += sum(b["runs"]["total"] for b in balls)
-        wickets += sum(len(b.get("wickets", [])) for b in balls)
+        runs += over_runs
+        wickets += over_wickets
     return dict(battingTeam=innings["team"], fieldingTeam=FIELDING_TEAM,
                 date=match["info"]["dates"][0], states=states)
 

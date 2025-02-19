@@ -2,6 +2,8 @@
 
 Replay the first innings of the 2024 IPL final between Sunrisers Hyderabad and Kolkata Knight Riders. Step through 19 over starts, compare up to three eligible bowlers, and select one to inspect their history against the striker.
 
+Use **Reveal actual bowler and result** to see who bowled the over, how many runs and wickets followed, and whether the captain chose one of the recommended bowlers.
+
 ## Run locally
 
 With Docker Compose installed, run `docker compose up --build` from the repository root. Open [the replay](http://localhost:8080). The app serves the React build and Spring Boot API from one port. PostgreSQL loads the included deliveries on first initialization. Run `python3 strategy/check.py` against the running stack to check the fixture and API.
