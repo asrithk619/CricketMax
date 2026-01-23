@@ -1,6 +1,5 @@
 # Cricket Batting Analyzer (Minimal)
 
-This repository contains a minimal, end-to-end scaffold for the resume project:
 
 - **C++/OpenCV**: A lightweight video analyzer that extracts swing-plane, backlift, and head-stability signals from training footage.
 - **Java/Spring Boot**: A REST API for session reports.
