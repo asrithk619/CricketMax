@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+cricmax:
+  storage:
+    postgres-url: "jdbc:postgresql://localhost:5432/cricmax"
+    postgres-user: "cricmax"
+    postgres-password: "changeme"
