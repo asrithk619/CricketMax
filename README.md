@@ -1,4 +1,4 @@
-# Cricket Batting Analyzer (Minimal)
+# Cricket Batting Analyzer 
 
 
 - **C++/OpenCV**: A lightweight video analyzer that extracts swing-plane, backlift, and head-stability signals from training footage.
