@@ -46,11 +46,8 @@ cd ml
 python inference.py --frames 120 --keypoints 17 --output session_stats.json
 ```
 
-## AWS Infrastructure (Sample)
+## AWS Infrastructure
 
 - `infra/ecs-task-definition.json` describes the ECS task for the PyTorch worker.
 - `infra/dynamodb-table.json` defines the DynamoDB table used for keypoint stats.
 
-## Notes
-
-This is a minimal implementation meant to demonstrate the architecture described in the resume entry. It can be expanded with real keypoint models, persistent storage, and production-ready deployment workflows.
