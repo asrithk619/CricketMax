@@ -1,0 +1,634 @@
+{
+  "battingTeam": "Sunrisers Hyderabad",
+  "fieldingTeam": "Kolkata Knight Riders",
+  "date": "2024-05-26",
+  "states": [
+    {
+      "over": 1,
+      "runs": 0,
+      "wickets": 0,
+      "batter": "Abhishek Sharma",
+      "previousBowler": null,
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 2,
+      "runs": 3,
+      "wickets": 1,
+      "batter": "RA Tripathi",
+      "previousBowler": "MA Starc",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 3,
+      "runs": 6,
+      "wickets": 2,
+      "batter": "RA Tripathi",
+      "previousBowler": "VG Arora",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 4,
+      "runs": 15,
+      "wickets": 2,
+      "batter": "RA Tripathi",
+      "previousBowler": "MA Starc",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 5,
+      "runs": 21,
+      "wickets": 2,
+      "batter": "RA Tripathi",
+      "previousBowler": "VG Arora",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 6,
+      "runs": 23,
+      "wickets": 3,
+      "batter": "AK Markram",
+      "previousBowler": "MA Starc",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 7,
+      "runs": 40,
+      "wickets": 3,
+      "batter": "Nithish Kumar Reddy",
+      "previousBowler": "VG Arora",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 8,
+      "runs": 47,
+      "wickets": 4,
+      "batter": "AK Markram",
+      "previousBowler": "Harshit Rana",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 9,
+      "runs": 51,
+      "wickets": 4,
+      "batter": "H Klaasen",
+      "previousBowler": "SP Narine",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 10,
+      "runs": 58,
+      "wickets": 4,
+      "batter": "H Klaasen",
+      "previousBowler": "Harshit Rana",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 11,
+      "runs": 61,
+      "wickets": 4,
+      "batter": "H Klaasen",
+      "previousBowler": "SP Narine",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 4
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 12,
+      "runs": 70,
+      "wickets": 5,
+      "batter": "H Klaasen",
+      "previousBowler": "AD Russell",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 4
+        }
+      ]
+    },
+    {
+      "over": 13,
+      "runs": 72,
+      "wickets": 6,
+      "batter": "Abdul Samad",
+      "previousBowler": "CV Varun",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 3
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 3
+        }
+      ]
+    },
+    {
+      "over": 14,
+      "runs": 82,
+      "wickets": 7,
+      "batter": "PJ Cummins",
+      "previousBowler": "AD Russell",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 3
+        }
+      ]
+    },
+    {
+      "over": 15,
+      "runs": 90,
+      "wickets": 7,
+      "batter": "H Klaasen",
+      "previousBowler": "CV Varun",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 2
+        }
+      ]
+    },
+    {
+      "over": 16,
+      "runs": 90,
+      "wickets": 8,
+      "batter": "PJ Cummins",
+      "previousBowler": "Harshit Rana",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 2
+        }
+      ]
+    },
+    {
+      "over": 17,
+      "runs": 98,
+      "wickets": 8,
+      "batter": "JD Unadkat",
+      "previousBowler": "SP Narine",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 2
+        }
+      ]
+    },
+    {
+      "over": 18,
+      "runs": 108,
+      "wickets": 8,
+      "batter": "PJ Cummins",
+      "previousBowler": "Harshit Rana",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 0
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 2
+        }
+      ]
+    },
+    {
+      "over": 19,
+      "runs": 113,
+      "wickets": 9,
+      "batter": "PJ Cummins",
+      "previousBowler": "SP Narine",
+      "candidates": [
+        {
+          "bowler": "MA Starc",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "VG Arora",
+          "oversRemaining": 1
+        },
+        {
+          "bowler": "Harshit Rana",
+          "oversRemaining": 0
+        },
+        {
+          "bowler": "SP Narine",
+          "oversRemaining": 0
+        },
+        {
+          "bowler": "AD Russell",
+          "oversRemaining": 2
+        },
+        {
+          "bowler": "CV Varun",
+          "oversRemaining": 2
+        }
+      ]
+    }
+  ]
+}
