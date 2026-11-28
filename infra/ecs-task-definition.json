@@ -1,0 +1,18 @@
+{
+  "family": "cricmax-keypoint-worker",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "containerDefinitions": [
+    {
+      "name": "keypoint-worker",
+      "image": "cricmax/keypoint-worker:latest",
+      "essential": true,
+      "environment": [
+        {"name": "S3_BUCKET", "value": "cricmax-training-videos"},
+        {"name": "DDB_TABLE", "value": "cricmax-keypoint-stats"}
+      ]
+    }
+  ]
+}
